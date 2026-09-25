@@ -15,7 +15,7 @@ The system is compact and can be easily integrated into any helmet without affec
 
 ---
 ## Project Folder Structure
-
+```
 Smart-Helmet-Accident-Drowsiness-Detection/
 │
 ├── Arduino/
@@ -37,7 +37,7 @@ Smart-Helmet-Accident-Drowsiness-Detection/
 │   └── example_data.csv         # Sample event logs
 │
 └── README.md                    # Documentation
-
+```
 ---
 
 ## Hardware Components
