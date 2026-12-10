@@ -3,6 +3,8 @@
 This project is a low-cost, wearable smart helmet designed to improve rider safety by detecting accidents, monitoring drowsiness, and sending real-time alerts with GPS location.  
 The system is compact and can be easily integrated into any helmet without affecting comfort or usability.
 
+
+
 ---
 
 ## Features
@@ -102,8 +104,8 @@ Feel free to fork this repository, open issues, or suggest improvements. Contrib
 ---
 
 ## Contact
-Created by Praveen & Sohit
-For queries or collaboration: *prav9406@gmail.com*  
+Created by Sohit Sahu and Praveen kumar Patel
+For queries or collaboration: *sohit662006@gmail.com*  
 
 ---
 
